@@ -6,3 +6,4 @@ dist/
 # Cloudflare local dev secrets / state
 .dev.vars
 .wrangler/
+Students/
